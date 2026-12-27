@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Little Message for You</title>
+<link rel="icon" href="assets/icons/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&family=Playfair+Display:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div class="lights" aria-hidden="true"></div><div id="sky" aria-hidden="true"></div>
+<div class="audio" hidden><button id="play">Play music</button><button id="mute">Mute</button></div>
+<audio id="music" src="assets/music/holiday.mp3" loop preload="auto"></audio>
+<main>
+<section id="welcome" hidden><p class="hello" id="hello"></p><h1>A Little Message for You</h1><p>A little surprise, made with love.</p><p><small>Christmas and New Year Edition</small></p><p>Someone has prepared a little surprise for you.</p><button data-go="greeting">Open Your Surprise</button></section>
+<section id="greeting" hidden><h1>Merry Christmas &amp; Happy New Year!</h1><p>Sometimes, a simple message can remind someone how much they mean to us. Here's a little something I made especially for you.</p><button data-go="envelope">Read Your Letter 💌</button></section>
+<section id="envelope" hidden><button id="env" aria-label="Open your letter"><span class="paper"></span><span class="pocket"></span><span class="flap"></span><span class="seal">E</span><span class="to" id="to"></span></button><p>Tap to open your letter.</p></section>
+<section id="letter" hidden><article><h2 id="title"></h2><div id="body"></div></article><button data-go="closing">Continue</button></section>
+<section id="closing" hidden><h2>Thank you for taking the time to read my little message.</h2><p>Sending you lots of love and warm wishes!</p><p class="hello">With love, Ella ❤️</p><a class="btn" href="https://m.me/ella.tuliao.12" target="_blank" rel="noopener noreferrer">Send Ella a little reaction 💌</a><button data-go="letter">Read the letter again</button><button data-go="welcome">Back to the beginning</button></section>
+<section id="missing" hidden><h1>This little surprise got lost</h1><p>The link looks incomplete or mistyped. Please ask Ella to send your personal link again.</p></section>
+</main>
+<noscript><p>Please turn on JavaScript to open your letter.</p></noscript>
+<script src="js/recipients.js"></script><script src="js/music.js"></script><script src="js/app.js"></script></body></html>
