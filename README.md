@@ -28,3 +28,7 @@ Edit `js/recipients.js`: each entry has an id, `name`, `title`, `message` (blank
 - Not private: anyone can read every letter in the public files. Links are not passwords.
 - Fonts need internet; fallbacks are used otherwise.
 - One music track; no orchestral arrangement.
+
+
+## Updated gift-menu version
+The home flow now opens a three-option gift menu: My Letter, Memories, and Flowers. Five recipient groups have separate photo galleries. Classmates have no photo gallery. The uploaded photos are stored under `assets/images/memories/`.

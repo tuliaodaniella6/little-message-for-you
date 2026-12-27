@@ -14,7 +14,9 @@ I miss you guys so much! Wishing everyone happiness, good health, success, and m
 
 Thank you for being part of my senior high school memories and for being one of the friendships I'll always treasure.
 
-Miss you guys and love you always! 🥹❤️` },
+Miss you guys and love you always! 🥹❤️` , memories: [{ src: "assets/images/memories/pelo/pelo-01.webp", caption: "A little get-together" },
+    { src: "assets/images/memories/pelo/pelo-02.jpg", caption: "Good food, good company" },
+    { src: "assets/images/memories/pelo/pelo-03.webp", caption: "Pelo moments" }]},
 
 "my-sixkwela": { name: "My Sixkwela", title: "Merry Christmas & Happy New Year, My Sixkwela! 🎄✨", message: `Hello, My Sixkwela! ❤️
 
@@ -32,7 +34,9 @@ I'm really thankful that college became more memorable because I met you guys. I
 
 Wishing everyone happiness, good health, success, and more blessings this coming year. I hope we all achieve the dreams we're working hard for.
 
-Thank you for being part of my college life. I'm lucky to have you guys! More memories together, okay? Don't forget me! HAHAHA. 🥹❤️` },
+Thank you for being part of my college life. I'm lucky to have you guys! More memories together, okay? Don't forget me! HAHAHA. 🥹❤️` , memories: [{ src: "assets/images/memories/sixkwela/sixkwela-01.webp", caption: "College memories" },
+    { src: "assets/images/memories/sixkwela/sixkwela-02.webp", caption: "Gala with my people" },
+    { src: "assets/images/memories/sixkwela/sixkwela-03.jpg", caption: "More moments together" }]},
 
 "my-trio": { name: "My Gastador Girls", title: "Merry Christmas & Happy New Year, My Gastador Girls! 🎄✨", message: `Hello, Ebeng and Frenzy! ❤️
 
@@ -46,7 +50,9 @@ I'll always treasure our little moments, our conversations, and all the experien
 
 I hope this friendship will last for many more years. Marami pa tayong places na pupuntahan, foods na titikman, and experiences na ie-explore together. Sana matuloy na rin yung mga travel plans na lagi nating pinapangarap! HAHAHA. I can't wait for the day na matupad natin lahat ng iyon.
 
-Thank you for always making me feel special, beautiful, and appreciated. I'm really lucky to have you both in my life.` },
+Thank you for always making me feel special, beautiful, and appreciated. I'm really lucky to have you both in my life.` , memories: [{ src: "assets/images/memories/trio/trio-01.webp", caption: "Our little gala" },
+    { src: "assets/images/memories/trio/trio-02.webp", caption: "Random adventures" },
+    { src: "assets/images/memories/trio/trio-03.webp", caption: "The three of us" }]},
 
 "mona-eljay": { name: "Mona & Eljay", title: "Merry Christmas & Happy New Year, Mona & Eljay! 🎄✨", message: `Hello, Mona and Eljay! ❤️
 
@@ -60,7 +66,9 @@ I'm grateful for all our conversations, tawanan, and the little moments we've sh
 
 I hope this friendship continues for many more years. More kwentuhan, more tawanan, more gala, and more random updates pa sana! I hope we continue to be there for each other as we grow and experience different things in life.
 
-Thank you for being part of my life and for listening to all my stories, even my endless love life updates. HAHAHA! I'm really lucky to have friends like you both. Please don't get tired of listening to me! 😭❤️` },
+Thank you for being part of my life and for listening to all my stories, even my endless love life updates. HAHAHA! I'm really lucky to have friends like you both. Please don't get tired of listening to me! 😭❤️` , memories: [{ src: "assets/images/memories/mona-eljay/mona-eljay-01.webp", caption: "A night to remember" },
+    { src: "assets/images/memories/mona-eljay/mona-eljay-02.webp", caption: "More silly selfies" },
+    { src: "assets/images/memories/mona-eljay/mona-eljay-03.webp", caption: "Our little moments" }]},
 
 "tech-pro-fam": { name: "Tech/PRO Fam", title: "Merry Christmas & Happy New Year, Tech/PRO Fam! 🎄✨", message: `Hello, Tech/PRO Fam! ❤️
 
@@ -74,7 +82,9 @@ I know one year lang yung service ko with you guys because I'll be stepping down
 
 I hope we continue to support each other and achieve more things in our own journeys. Wherever life takes us, I hope we still get to catch up, share stories, and remember the good times we had as a team.
 
-Thank you for making my CSC experience memorable. I'm really grateful to have met and worked with you guys. Wishing everyone more success and happiness in the coming years!` },
+Thank you for making my CSC experience memorable. I'm really grateful to have met and worked with you guys. Wishing everyone more success and happiness in the coming years!` , memories: [{ src: "assets/images/memories/tech-pro-fam/tech-pro-01.webp", caption: "Team memories" },
+    { src: "assets/images/memories/tech-pro-fam/tech-pro-02.webp", caption: "One more group photo" },
+    { src: "assets/images/memories/tech-pro-fam/tech-pro-03.webp", caption: "Tech/PRO moments" }]},
 
 "classmates": { name: "My Classmates", title: "Merry Christmas & Happy New Year, Classmates! 🎄✨", message: `Hi, guys! ❤️
 
