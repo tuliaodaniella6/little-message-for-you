@@ -76,15 +76,32 @@ Merry Christmas and Happy New Year, guys!
 
 I hope you all had a wonderful Christmas filled with happiness, love, and beautiful moments with your families. As we welcome another year, I wish everyone good health, success, more blessings, and new opportunities. Sana maging successful and happy ang bawat isa sa atin!
 
-First of all, thank you for being part of my year. Dami kong natutunan sa inyo, not just when it comes to our responsibilities, but also through the experiences and lessons we shared together. I'm grateful that I got the chance to work with you guys and become part of this team.
+First of all, thank you for being part of my year. Dami kong natutunan sa inyo, not just when it comes to our responsibilities, but also through the experiences and lessons we shared together. I'm grateful that I got the chance to work with you guys and become part of this committee.
 
-I know one year lang yung service ko with you guys because I'll be stepping down from my position. Sorry na agad, iiwan ko na muna ang CSC duties ko! HAHAHA. But even though my time in this position will only be for a year, I'll always treasure the memories, kwentuhan, experiences, and lessons I've gained with all of you.
+Since I won't be running for Senator again next academic year, this will be my last year serving with you guys. Sorry, hindi na ako babalik sa CSC! HAHAHA. But seriously, I'm really thankful for this experience. I'll always treasure the memories, kwentuhan, experiences, and lessons I've gained with all of you. Thank you for trusting me and for making this journey worth remembering. I'm happy I got to be part of this committee, even for just a year. ❤️
 
-I hope we continue to support each other and achieve more things in our own journeys. Wherever life takes us, I hope we still get to catch up, share stories, and remember the good times we had as a team.
+I hope we continue to support each other and achieve more things in our own journeys. Wherever life takes us, I hope we still get to catch up, share stories, and remember the good times we had as a committee.
 
 Thank you for making my CSC experience memorable. I'm really grateful to have met and worked with you guys. Wishing everyone more success and happiness in the coming years!` , memories: [{ src: "assets/images/memories/tech-pro-fam/tech-pro-01.webp", caption: "Team memories" },
     { src: "assets/images/memories/tech-pro-fam/tech-pro-02.webp", caption: "One more group photo" },
     { src: "assets/images/memories/tech-pro-fam/tech-pro-03.webp", caption: "Tech/PRO moments" }]},
+
+"csc-fam": { name: "CSC Fam", title: "Merry Christmas & Happy New Year, CSC Fam! 🎄✨", message: `Merry Christmas & Happy New Year, CSC Fam! ❤️
+
+As this year comes to an end, I just want to take a moment to thank each and every one of you for trusting me and allowing me to be part of this family.
+
+Even though we've only been together for almost a year, I'm truly grateful for every experience, lesson, memory, and bond we've shared. I enjoyed every moment with you guys—from our simple conversations and laughter to the challenges and experiences that taught us many things. Every moment became a meaningful part of my journey, and I'll always treasure them.
+
+Thank you for the trust, support, friendship, and all the memories we've created together. I'm happy that I got the chance to know you, learn from you, and share these experiences with you. I hope you all know how much I appreciate each one of you.
+
+As we welcome another year, I wish everyone happiness, good health, success, and more blessings. May we continue growing, achieving our goals, and creating more wonderful memories together.
+
+Once again, thank you for everything, CSC Fam! Almost a year may seem short, but the memories and bond we've built will always be special to me. Love you guys! ❤️`, memories: [
+    { src: "assets/images/memories/csc-fam/csc-fam-1.webp", caption: "CSC Fam memories" },
+    { src: "assets/images/memories/csc-fam/csc-fam-2.webp", caption: "Moments we shared" },
+    { src: "assets/images/memories/csc-fam/csc-fam-3.webp", caption: "A bond to remember" }
+  ]},
+
 
 "classmates": { name: "My Classmates", title: "Merry Christmas & Happy New Year, Classmates! 🎄✨", message: `Hi, guys! ❤️
 
@@ -98,5 +115,9 @@ I hope we continue to create good memories together, enjoy our college journey, 
 
 Wishing all of us more achievements, opportunities, and reasons to smile. Hopefully, we'll all reach the dreams we're working hard for.
 
-Enjoy the holidays, guys! Take care always, and good luck to all of us in the coming year! ❤️` }
+Enjoy the holidays, guys! Take care always, and good luck to all of us in the coming year! ❤️`, memories: [
+    { src: "assets/images/memories/classmates/classmates-1.webp", caption: "Classroom memories" },
+    { src: "assets/images/memories/classmates/classmates-2.webp", caption: "A moment with our classmates" },
+    { src: "assets/images/memories/classmates/classmates-3.webp", caption: "More college memories" }
+  ] }
 };

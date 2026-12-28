@@ -60,3 +60,12 @@ article h2{color:var(--wine);text-align:center;font-size:1.5rem}#body p{margin:1
 .flower-card img{display:block;width:100%;height:clamp(190px,29vw,285px);object-fit:contain;object-position:center;border-radius:7px;background:#eadbc6}
 .flower-card figcaption{padding:.55rem .1rem .1rem;color:#56342b;font:600 1.05rem 'Cormorant Garamond',serif}
 @media(max-width:520px){.memory-grid{gap:1.15rem .7rem}.memory-card{padding:.48rem .48rem .65rem}.memory-card img{height:150px}.memory-card:nth-child(3){width:76%}.memory-card:nth-child(3) img{height:185px}.memory-card span{font-size:1.05rem}.flower-gallery{grid-template-columns:1fr;max-width:19rem;gap:1rem}.flower-card:nth-child(2){transform:rotate(1deg)}.flower-card img{height:265px}}
+
+
+/* Keep Classmates and CSC Fam memory galleries in one vertical column. */
+.memory-grid.single-column{grid-template-columns:minmax(0,1fr);max-width:min(100%,34rem);margin-left:auto;margin-right:auto;gap:1.5rem}
+.memory-grid.single-column .memory-card{width:100%;max-width:100%;justify-self:stretch;transform:none}
+.memory-grid.single-column .memory-card img{width:100%;height:auto;max-height:560px;object-fit:contain;object-position:center;background:#e9dfd0}
+.memory-grid.single-column .memory-card:nth-child(3){grid-column:auto;width:100%;margin-top:0}
+.memory-grid.single-column .memory-card:hover{transform:translateY(-3px)}
+@media(max-width:520px){.memory-grid.single-column{max-width:100%;gap:1rem}.memory-grid.single-column .memory-card img{max-height:unset;height:auto}}

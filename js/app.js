@@ -22,16 +22,20 @@ function buildMemories() {
     }); gallery.append(card);
   });
   const hasPhotos = photos.length > 0;
-  const letterOnly = recipientId === 'classmates';
-  $('memoriesButton').hidden = letterOnly || !hasPhotos;
-  $('flowersButton').hidden = letterOnly;
+  const singleColumn = ['classmates', 'csc-fam'].includes(recipientId);
+  gallery.classList.toggle('single-column', singleColumn);
+  $('memoriesButton').hidden = !hasPhotos;
+  $('flowersButton').hidden = false;
 }
 if (person) {
   $('hello').textContent = `Hello, ${person.name}! ❤️`;
   $('menuHello').textContent = `A little something for ${person.name} ❤️`;
   $('to').textContent = `For ${person.name}`;
   $('title').textContent = person.title;
-  [...person.message.split('\n\n'), 'With love, Ella ❤️'].forEach((text, i) => {
+  const signature = ['tech-pro-fam', 'csc-fam'].includes(recipientId)
+    ? 'With love, Your Senator Ella ❤️'
+    : 'With love, Ella ❤️';
+  [...person.message.split('\n\n'), signature].forEach((text, i) => {
     const p = document.createElement('p'); p.textContent = text; p.style.animationDelay = `${Math.min(i * .25, 2)}s`; $('body').append(p);
   });
   buildMemories();
