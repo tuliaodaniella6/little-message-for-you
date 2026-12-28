@@ -17,6 +17,7 @@ In this folder: `python -m http.server`, then open http://localhost:8000/?to=my-
    - ...?to=mona-eljay
    - ...?to=tech-pro-fam
    - ...?to=classmates
+   - CSC Fam: https://tuliaodaniella6.github.io/little-message-for-you/?to=csc-fam
 
 ## Edit or add people
 Edit `js/recipients.js`: each entry has an id, `name`, `title`, `message` (blank line between paragraphs). Commit the change; Pages republishes it.
