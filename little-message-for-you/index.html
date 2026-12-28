@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Little Message for You</title><link rel="icon" href="assets/icons/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&family=Playfair+Display:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div class="lights" aria-hidden="true"></div><div id="sky" aria-hidden="true"></div>
+<div class="audio"><button id="play" type="button">Play music</button><button id="mute" type="button">Mute</button></div>
+<audio id="music" src="assets/music/holiday.mp3" loop preload="auto"></audio>
+<main>
+<section id="welcome" hidden><p class="hello" id="hello"></p><h1>Merry Christmas &amp; Happy New Year!</h1><p>A little surprise, made with love.</p><p>I've prepared three little gifts just for you.</p><button data-go="menu">See Your Gifts 🎁</button></section>
+<section id="menu" hidden><p class="hello" id="menuHello"></p><h1>Christmas &amp; New Year Gifts</h1><p class="subtitle">Choose a little something made with love.</p>
+<div class="gift-grid">
+<button class="gift-card" data-go="envelope"><span class="gift-art envelope-art" aria-hidden="true">💌</span><strong>My Letter</strong><small>A message for you</small></button>
+<button class="gift-card" id="memoriesButton" data-go="memories"><span class="gift-art" aria-hidden="true">🧸</span><strong>Memories</strong><small>Our little moments</small></button>
+<button class="gift-card" id="flowersButton" data-go="flowers"><span class="gift-art" aria-hidden="true">💐</span><strong>Flowers</strong><small>A bouquet for you</small></button>
+</div><p class="menu-note">Open them in any order. ❤️</p></section>
+<section id="envelope" hidden><button id="env" aria-label="Open your letter"><span class="paper"></span><span class="pocket"></span><span class="flap"></span><span class="seal">E</span><span class="to" id="to"></span></button><p>Tap to open your letter.</p><button class="secondary" data-go="menu">Back to gifts</button></section>
+<section id="letter" hidden><article><h2 id="title"></h2><div id="body"></div></article><button class="secondary" data-go="menu">Back to gifts</button></section>
+<section id="memories" hidden><p class="hello">Little moments, big memories</p><h1 id="memoryTitle">Our Memories 📸</h1><p id="memoryIntro">A few moments I want to keep close.</p><div id="memoryGallery" class="memory-grid"></div><button data-go="menu">Back to gifts</button></section>
+<section id="flowers" hidden><p class="hello">A little bouquet for you</p><h1>Sending You Flowers</h1><p>Just a little reminder that you deserve beautiful things.</p><div class="flower-gallery"><figure class="flower-card"><img src="assets/images/flowers/blue-tulips.jpg" alt="A realistic bouquet of blue tulips wrapped in pale blue paper"><figcaption>Blue tulips 💙</figcaption></figure><figure class="flower-card"><img src="assets/images/flowers/mixed-bouquet.jpg" alt="A bouquet of sunflowers, pink tulips, and lilies wrapped in blush paper"><figcaption>A little sunshine 🌻</figcaption></figure><figure class="flower-card"><img src="assets/images/flowers/white-lilies.jpg" alt="A bouquet of elegant white lilies wrapped in ivory paper"><figcaption>White lilies 🤍</figcaption></figure></div><p class="flower-note">May your days bloom with happiness, love, and good things. 🌷</p><button data-go="menu">Back to gifts</button></section>
+<section id="closing" hidden><h2>Thank you for taking the time to read my little message.</h2><p>Sending you lots of love and warm wishes!</p><p class="hello">With love, Ella ❤️</p><a class="btn" href="https://m.me/ella.tuliao.12" target="_blank" rel="noopener noreferrer">Send Ella a little reaction 💌</a><button data-go="letter">Read the letter again</button><button class="secondary" data-go="menu">Back to gifts</button></section>
+<section id="missing" hidden><h1>This little surprise got lost</h1><p>The link looks incomplete or mistyped. Please ask Ella to send your personal link again.</p></section>
+</main><dialog id="photoViewer" class="photo-viewer"><button class="viewer-close" id="closeViewer" aria-label="Close photo">×</button><img id="viewerImage" alt="Expanded memory"><p id="viewerCaption"></p></dialog>
+<noscript><p>Please turn on JavaScript to open your gifts.</p></noscript>
+<script src="js/recipients.js"></script><script src="js/music.js"></script><script src="js/app.js"></script></body></html>
